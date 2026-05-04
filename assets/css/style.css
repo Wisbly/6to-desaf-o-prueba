@@ -1,0 +1,206 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background-color: #f0f2f5;
+  color: #1a1a2e;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 3rem 1rem 4rem;
+}
+
+.app-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.app-header h1 {
+  font-size: 2rem;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+.app-header h1 span {
+  color: #e94560;
+}
+
+.app-header p {
+  color: #666;
+  font-size: 0.95rem;
+  margin-top: 0.3rem;
+}
+
+.card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 2rem 2.2rem;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.09);
+  width: 100%;
+  max-width: 520px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  margin-bottom: 1.1rem;
+}
+
+.form-group label {
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: #888;
+}
+
+.form-group input,
+.form-group select {
+  padding: 0.72rem 1rem;
+  border: 2px solid #e0e0e0;
+  border-radius: 9px;
+  font-size: 1rem;
+  color: #1a1a2e;
+  background: #fafafa;
+  outline: none;
+  transition: border-color 0.2s, background 0.2s;
+  width: 100%;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  border-color: #e94560;
+  background: #fff;
+}
+
+.form-group input::placeholder {
+  color: #bbb;
+}
+
+.btn-convertir {
+  width: 100%;
+  padding: 0.85rem;
+  background-color: #e94560;
+  color: #fff;
+  border: none;
+  border-radius: 9px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.15s;
+  margin-top: 0.4rem;
+  letter-spacing: 0.3px;
+}
+
+.btn-convertir:hover:not(:disabled) {
+  background-color: #c73652;
+  transform: translateY(-1px);
+}
+
+.btn-convertir:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.error-box {
+  margin-top: 1.2rem;
+  padding: 0.75rem 1rem;
+  background-color: #fdecea;
+  border: 1px solid #f5c6cb;
+  border-radius: 8px;
+  color: #c0392b;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.resultado-box {
+  margin-top: 1.4rem;
+  background: linear-gradient(135deg, #1a1a2e 0%, #0f3460 100%);
+  border-radius: 12px;
+  padding: 1.4rem 1.6rem;
+  text-align: center;
+  color: #fff;
+}
+
+.resultado__label {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #aaa;
+  margin-bottom: 0.5rem;
+}
+
+.resultado__valor {
+  font-size: 1.1rem;
+  color: #ccc;
+}
+
+.resultado__igual {
+  font-size: 1.4rem;
+  color: #e94560;
+  margin: 0.3rem 0;
+  font-weight: 700;
+}
+
+.resultado__converted {
+  font-size: 2.2rem;
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.resultado__converted span {
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #e94560;
+  margin-left: 0.3rem;
+}
+
+.resultado__nombre {
+  font-size: 0.82rem;
+  color: #aaa;
+  margin-top: 0.4rem;
+}
+
+.chart-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 1.8rem 2rem;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.09);
+  width: 100%;
+  max-width: 520px;
+  margin-top: 1.5rem;
+}
+
+.chart-card h2 {
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: #888;
+  margin-bottom: 1.2rem;
+}
+
+.hidden {
+  display: none;
+}
+
+@media (max-width: 560px) {
+  .card,
+  .chart-card {
+    padding: 1.4rem 1.2rem;
+  }
+
+  .app-header h1 {
+    font-size: 1.5rem;
+  }
+
+  .resultado__converted {
+    font-size: 1.8rem;
+  }
+}

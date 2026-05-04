@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Conversor de Monedas</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <header class="app-header">
+    <h1>Conversor de <span>Monedas</span></h1>
+    <p>Convierte pesos chilenos a otras monedas usando datos en tiempo real.</p>
+  </header>
+
+  <main class="card">
+    <div class="form-group">
+      <label for="monto">Monto en pesos chilenos (CLP)</label>
+      <input
+        type="number"
+        id="monto"
+        placeholder="Ej: 100000"
+        min="1"
+      />
+    </div>
+
+    <div class="form-group">
+      <label for="moneda">Moneda de destino</label>
+      <select id="moneda">
+        <option value="dolar">Dólar estadounidense (USD)</option>
+        <option value="euro">Euro (EUR)</option>
+        <option value="uf">Unidad de Fomento (UF)</option>
+        <option value="utm">UTM</option>
+      </select>
+    </div>
+
+    <button class="btn-convertir" id="btn-convertir">Convertir</button>
+
+    <div id="error" class="error-box hidden"></div>
+    <div id="resultado" class="resultado-box hidden"></div>
+  </main>
+
+  <section id="chart-section" class="chart-card hidden">
+    <h2>Historial — últimos 10 días</h2>
+    <canvas id="grafico"></canvas>
+  </section>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
